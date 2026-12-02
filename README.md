@@ -2,7 +2,7 @@
 
 > **An Unofficial Visual Field Guide and Interactive Prompt Workbench for Legal Professionals**
 
-[![GitHub Pages Deployment](https://github.com/kiru6006/legal-prompts-collection/actions/workflows/deploy.yml/badge.svg)](https://kiru6006.github.io/legal-prompts-collection/)
+[![GitHub Pages Deployment](https://github.com/kiru6006/legal-ai-skills-prompts/actions/workflows/deploy.yml/badge.svg)](https://kiru6006.github.io/legal-ai-skills-prompts/)
 [![Licence: Apache-2.0](https://img.shields.io/badge/Licence-Apache%202.0-blue.svg)](LICENSE)
 [![Zero-Persistence Privacy](https://img.shields.io/badge/Privacy-Zero--Persistence%20Local-emerald.svg)](#zero-persistence-privacy-model)
 [![Canonical Skills](https://img.shields.io/badge/Official%20Skills-151-indigo.svg)](#official-skill-categories)
@@ -17,7 +17,7 @@ The **Claude Legal Skills Workbench** is an independent educational platform des
 Rather than treating AI as an unstructured chat interface, this workbench demonstrates how to use **Anthropic's official `claude-for-legal` architecture** to turn Claude into a deterministic legal workbench grounded in law firm playbooks, matter workspaces, and professional verification standards.
 
 ### Live Application
-- **Production URL**: [https://kiru6006.github.io/legal-prompts-collection/](https://kiru6006.github.io/legal-prompts-collection/)
+- **Production URL**: [https://kiru6006.github.io/legal-ai-skills-prompts/](https://kiru6006.github.io/legal-ai-skills-prompts/)
 - **Upstream Source**: [anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal)
 - **Pinned Commit SHA**: `4a6c651889c97cc9140580363c73e0eb17379c2b`
 - **Hosting**: Static single-page application on GitHub Pages (Zero backend servers)
@@ -158,7 +158,7 @@ For advocates and lawyers without CLI access:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/kiru6006/legal-prompts-collection.git
+git clone https://github.com/kiru6006/legal-ai-skills-prompts.git
 cd legal-prompts-collection
 
 # 2. Install Node dependencies

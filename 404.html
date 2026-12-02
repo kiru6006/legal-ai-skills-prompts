@@ -6,7 +6,8 @@
     <script type="text/javascript">
       // GitHub Pages SPA redirect
       var l = window.location;
-      var repo = '/legal-prompts-collection/';
+      var seg = l.pathname.split('/')[1];
+      var repo = seg ? '/' + seg + '/' : '/legal-ai-skills-prompts/';
       if (l.pathname.startsWith(repo)) {
         var sub = l.pathname.slice(repo.length);
         if (sub && !sub.startsWith('#')) {

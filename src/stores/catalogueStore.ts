@@ -29,7 +29,7 @@ export const useCatalogueStore = create<CatalogueStore>((set, get) => ({
       `${cleanBase}data/skills.json`,
       './data/skills.json',
       'data/skills.json',
-      '/legal-prompts-collection/data/skills.json',
+      '/legal-ai-skills-prompts/data/skills.json',
       '/data/skills.json'
     ];
 

@@ -21,7 +21,7 @@ An Unofficial Visual Guide and Interactive Learning Platform for AI-Assisted Leg
 | Content engineering      | Python, Pydantic, Markdown, JSON                                                                                          |
 | Hosting                  | GitHub Pages                                                                                                              |
 | Repository               | `kiru6006/legal-prompts-collection`                                                                                            |
-| Proposed application URL | [https://kiru6006.github.io/legal-prompts-collection/](https://kiru6006.github.io/legal-prompts-collection/) |
+| Proposed application URL | [https://kiru6006.github.io/legal-ai-skills-prompts/](https://kiru6006.github.io/legal-ai-skills-prompts/) |
 | Upstream repository      | [https://github.com/anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal)   |
 | Commercial model         | Free educational platform for MVP                                                                                         |
 | Infrastructure model     | Static-first, serverless hosting                                                                                          |

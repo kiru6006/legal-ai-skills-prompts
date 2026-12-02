@@ -1,7 +1,7 @@
 # Architecture Specification
 
 ## 1. Static Web Architecture
-- **Host**: GitHub Pages (`https://kiru6006.github.io/legal-prompts-collection/`).
+- **Host**: GitHub Pages (`https://kiru6006.github.io/legal-ai-skills-prompts/`).
 - **Base URL**: `/legal-prompts-collection/` (configured in Vite via `base: '/legal-prompts-collection/'` or `./`).
 - **Client Runtime**: React 18, TypeScript, Tailwind CSS, Zustand, Fuse.js, Lucide Icons.
 - **Data Delivery**: Single compiled JSON file at `public/data/skills.json` loaded via HTTP GET.

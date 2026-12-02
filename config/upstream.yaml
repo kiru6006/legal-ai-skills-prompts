@@ -6,8 +6,8 @@ upstream:
   branch: main
   verified_at: "2026-11-24T15:08:34Z"
   license: "Apache-2.0"
-  target_repository: "https://github.com/kiru6006/legal-prompts-collection.git"
-  deployment_base_url: "/legal-prompts-collection/"
+  target_repository: "https://github.com/kiru6006/legal-ai-skills-prompts.git"
+  deployment_base_url: "/legal-ai-skills-prompts/"
 
 categories:
   - id: ai-governance-legal

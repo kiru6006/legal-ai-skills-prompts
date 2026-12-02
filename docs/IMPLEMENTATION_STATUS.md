@@ -1,7 +1,7 @@
 # Implementation Status & Acceptance Report
 
 - **Date**: 2026-11-24
-- **Repository Target**: `https://github.com/kiru6006/legal-prompts-collection.git`
+- **Repository Target**: `https://github.com/kiru6006/legal-ai-skills-prompts.git`
 - **Upstream Pinned Commit**: `4a6c651889c97cc9140580363c73e0eb17379c2b`
 
 ## Summary of Completed Phases
